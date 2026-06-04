@@ -1,0 +1,13 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  m_ProductName: TunnelInspectionSimulator
+  m_CompanyName: TunnelInspection
+  m_DefaultScreenWidth: 1920
+  m_DefaultScreenHeight: 1080
+  m_FullscreenMode: 1
+  m_ScreenOrientation: 0
+  m_RunInBackground: 1
+  m_DisplayResolutionDialog: 0
+  m_SplashScreenBackgroundColor: {r: 0.04, g: 0.04, b: 0.06, a: 1}
